@@ -1,0 +1,12 @@
+2026-11-30 09:24:13,403 [main] DEBUG es.ciudadescolar.DboManager              - Abierta la BD asociada al fichero [C:\Users\alumno\DAM2\AADD\UD04\bbddoo2627\alumnos.db4o]
+2026-11-30 09:24:13,408 [main] DEBUG es.ciudadescolar.DboManager              - Se ha guardado bien el objeto alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 09:24:13,408 [main] INFO  es.ciudadescolar.Main                    - Guardado alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 09:24:13,411 [main] DEBUG es.ciudadescolar.DboManager              - Alumno recuperado con expediente [101]
+2026-11-30 09:24:13,411 [main] INFO  es.ciudadescolar.Main                    - Recuperado alumno con expediente [101]
+2026-11-30 09:24:13,412 [main] WARN  es.ciudadescolar.DboManager              - El alumno consultado con expediente [102] no se ha localizado en la BD
+2026-11-30 09:24:13,412 [main] INFO  es.ciudadescolar.Main                    - No recuperado alumno con expediente [102]
+2026-11-30 09:24:13,414 [main] DEBUG es.ciudadescolar.DboManager              - Se ha borrado correctamente el alumno indicado
+2026-11-30 09:24:13,414 [main] INFO  es.ciudadescolar.Main                    - Borrado el alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 09:24:13,415 [main] INFO  es.ciudadescolar.Main                    - Las operaciones previas han sido tal y como esperabamos
+2026-11-30 09:24:13,419 [main] DEBUG es.ciudadescolar.DboManager              - Cerrada correctamente la BD
+2026-11-30 09:24:13,419 [main] DEBUG es.ciudadescolar.Main                    - Cerrada la BD correctamente
